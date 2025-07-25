@@ -2,8 +2,9 @@
 For the most part, we adhere to the [official GDScript style guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html).
 
 Key points:
-* Variables and functions are named in snake case, eg: `my_variable_name`
-* Variables and functions which are private and should not be accessed outside of a given script, are named starting with an '_', eg: `_my_private_function()`
+* Variables and functions are named in snake case, eg: `var my_variable_name`
+* Variables and functions which are private and should not be accessed outside of a given script, are named starting with an '_', eg: `func _my_private_function()`
+* Named constants are named in macro case, eg: `const MY_CONSTANT_VALUE : int = 42`
 
 # Types
 Whenever a variable is declared, its type is always specified, to make the code explicit and easily understandable. If a function returns a value, the return type is always specified in the function signature.
