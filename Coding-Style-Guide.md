@@ -11,6 +11,13 @@ Whenever a variable is declared, its type is always specified, to make the code 
 
 eg: `func my_example_function(my_input_param: String, my_other_input_param: int) -> bool:`
 
+# Scene node referencing
+When a scene node needs to be referenced (using `$MyLabel` for example) then it's set to a variable when the owning node is ready. We don't use the `$` syntax in the middle of arbitrary code. We set the variable using the `@onready` annotation. For example:
+
+`@onready`
+
+`var my_label = $MyLabel`
+
 # Function Parameters
 If a function parameter could potentially clash or be confused with a member or local variable, it is named to start with the prefix "in_".
 
